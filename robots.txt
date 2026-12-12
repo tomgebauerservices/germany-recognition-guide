@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tomgebauerservices.github.io/germany-recognition-guide/sitemap.xml
